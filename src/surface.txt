@@ -975,3 +975,6 @@ git add .
   git add .
  git commit -m "the all the text are managed well and gooded way"
  git push
+
+
+ at first i will develop the interface of the fully furnished webpage ad make it well organised 
