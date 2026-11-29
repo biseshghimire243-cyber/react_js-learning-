@@ -984,3 +984,4 @@ git add .
 the backend will also make the grates impact so that the data will be the more hghestg and managed context
 the wall will be  enlarged ad managed on its own demanad on the waty
 all the data will be functional and managed so that the whole linne are managed on its own way 
+the both html and all the frontend code will be managed on its own way 
