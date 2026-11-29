@@ -978,3 +978,5 @@ git add .
 
 
  at first i will develop the interface of the fully furnished webpage ad make it well organised 
+ and then we will continue working on the frontend nd backend both
+ at firdt we will get the fronted which can manage all the thigs in the corredt manner s
