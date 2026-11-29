@@ -985,3 +985,4 @@ the backend will also make the grates impact so that the data will be the more h
 the wall will be  enlarged ad managed on its own demanad on the waty
 all the data will be functional and managed so that the whole linne are managed on its own way 
 the both html and all the frontend code will be managed on its own way 
+the database will also managed on its own grounded level and managed on  its own way
