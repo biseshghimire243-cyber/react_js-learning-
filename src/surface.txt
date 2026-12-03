@@ -1152,3 +1152,8 @@ so that the dta will be managed and well introduced so that the dta will be mana
   git add .
  git commit -m "the all the text are managed well and gooded way"
  git push
+
+ 
+  git add .
+ git commit -m "the all the text are managed well and gooded way"
+ git push
